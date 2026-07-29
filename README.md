@@ -4,7 +4,7 @@
 Software Engineering Student • Full Stack Developer
 </p>
 
-Desenvolvedor apaixonado por criar aplicações web modernas, integrações de APIs e soluções utilizando Inteligência Artificial. Atualmente desenvolvo projetos utilizando Python, PHP, TypeScript e React, sempre buscando aplicar boas práticas, arquitetura de software e experiências intuitivas para o usuário.
+Desenvolvedor que adora criar aplicações web modernas, integrações de APIs e soluções utilizando Inteligência Artificial. Atualmente desenvolvo projetos utilizando Python, PHP, TypeScript e React, sempre buscando aplicar boas práticas, arquitetura de software e experiências intuitivas para o usuário.
 
 ---
 
@@ -22,7 +22,7 @@ Projetos que representam minha experiência em **integrações de APIs**, **Inte
 
 ---
 
-## 💳 PagBank API Migration
+## PagBank API Migration
 
 `API Integration` • `Laravel` • `REST API`
 
@@ -48,7 +48,7 @@ PHP • Laravel • REST API • PagBank API
 
 ---
 
-## 🤖 AI Summaries
+## AI Summaries
 
 `Artificial Intelligence` • `Python`
 
@@ -68,7 +68,7 @@ Python • Flask • Whisper • Ollama • HTML • CSS
 
 ---
 
-## 🏋️ FitTrack
+## FitTrack
 
 `Full Stack` • `React`
 
@@ -90,7 +90,7 @@ React • TypeScript • Supabase
 
 ---
 
-## 💰 Telegram Finance Bot
+## Telegram Finance Bot
 
 `Automation` • `Telegram API`
 
@@ -149,7 +149,7 @@ Python • Telegram Bot API
 
 - 💼 LinkedIn
 - 🌐 Portfolio *(Em desenvolvimento)*
-- 📧 samuel.goncalves.ferraz@escola.pr.gov.br
+- 📧 samf89985@gmail.com
 
 ---
 
